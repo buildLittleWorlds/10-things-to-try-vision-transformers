@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache (large files)
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Generated images
+generated_images/
+outputs/
+
+# Logs
+*.log
+
+# Environment
+.env
